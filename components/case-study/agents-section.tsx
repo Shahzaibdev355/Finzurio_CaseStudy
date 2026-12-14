@@ -30,9 +30,14 @@ function AgentHub({ activeIndex, onSelect }: { activeIndex: number; onSelect: (i
           strokeWidth={i === activeIndex ? 1.5 : 1}
         />
       ))}
-      <circle cx={HUB.c} cy={HUB.c} r={34} className="fill-card stroke-foreground" />
-      <circle cx={HUB.c} cy={HUB.c} r={26} className="fill-none stroke-slate" strokeWidth={0.5} />
-      <text x={HUB.c} y={HUB.c + 4} textAnchor="middle" className="fill-foreground text-[10px] font-medium uppercase tracking-[0.12em]">
+      <circle cx={HUB.c} cy={HUB.c} r={50} className="fill-card stroke-foreground" />
+      <circle cx={HUB.c} cy={HUB.c} r={42} className="fill-none stroke-slate" strokeWidth={0.5} />
+      <text
+        x={HUB.c}
+        y={HUB.c + 3.5}
+        textAnchor="middle"
+        className="fill-foreground text-[9px] font-medium uppercase tracking-[0.1em]"
+      >
         Supervisor
       </text>
       {hubPositions.map((p, i) => {

@@ -65,21 +65,41 @@ function FlowDiagram({ active }: { active: number }) {
         <span className="text-xs text-muted-foreground">Natural-language question</span>
       </FlowNode>
       <Connector active={on('supervisor')} label="request" />
-      <div className="flex items-stretch justify-center gap-3">
+
+      <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-stretch">
+        <div aria-hidden />
+
         <FlowNode stepId="supervisor" active={on('supervisor')} className="min-w-44">
           <span className="text-sm font-medium text-foreground">Supervisor</span>
           <span className="text-xs text-muted-foreground">LangGraph</span>
         </FlowNode>
-        <div
-          className={cn(
-            'z-10 hidden flex-col justify-center rounded-lg border border-dashed px-3 py-2 text-left transition-opacity duration-500 sm:flex',
-            on('supervisor') ? 'border-slate opacity-100' : 'border-border opacity-50',
-          )}
-        >
-          <span className="text-xs font-medium text-foreground">Memory</span>
-          <span className="text-[10px] uppercase tracking-[0.1em] text-muted-foreground">To confirm</span>
+
+        <div className="hidden items-stretch sm:flex">
+          {/* horizontal connector */}
+          <div aria-hidden className="relative flex w-6 shrink-0 items-center">
+            <span className="absolute inset-x-0 h-px bg-border" />
+            <span
+              className={cn(
+                'absolute inset-x-0 h-px origin-left bg-ledger transition-transform duration-700 ease-out',
+                on('supervisor') ? 'scale-x-100' : 'scale-x-0',
+              )}
+            />
+          </div>
+
+          {/* memory node */}
+          <div
+            className={cn(
+              'z-10 flex min-w-0 flex-col justify-center rounded-lg border bg-card px-3 py-3 text-center transition-[border-color,box-shadow,opacity] duration-500',
+              on('supervisor') ? 'border-foreground shadow-soft opacity-100' : 'border-border opacity-60',
+            )}
+          >
+            <span className="text-balance text-sm font-medium text-foreground">AgentCore Memory</span>
+            <span className="text-xs text-muted-foreground">Chat checkpoints</span>
+          </div>
         </div>
       </div>
+
+
       <Connector active={on('agents')} label="route" />
       <FlowNode stepId="agents" active={on('agents')} className="flex-row flex-wrap justify-center gap-1.5 px-3">
         {agents.map((a) => (
@@ -110,7 +130,7 @@ function FlowDiagram({ active }: { active: number }) {
           on('response') ? 'border-ledger text-ledger-text opacity-100' : 'border-border text-muted-foreground opacity-60',
         )}
       >
-        <span aria-hidden>{'↺'}</span>
+        {/* <span></span> */}
         Results return through the agents to the supervisor, then to the user
       </div>
     </div>
@@ -155,7 +175,7 @@ export function ArchitectureSection() {
   })
 
   return (
-    <section ref={ref} id="architecture" aria-labelledby="architecture-title" className="border-t border-border py-24 md:py-32">
+    <section style={{ border: '' }} ref={ref} id="architecture" aria-labelledby="architecture-title" className="border-t border-border py-24 md:py-32">
       <Container className="flex flex-col gap-14">
         <SectionHeading
           id="architecture-title"

@@ -80,11 +80,18 @@ export function HeroSection() {
             <ProjectLinkButton link={projectLinks.github} />
           </div>
 
-          <dl data-hero-fade className="grid grid-cols-2 gap-x-6 gap-y-4 border-t border-border pt-6 sm:grid-cols-4">
+          <dl
+            data-hero-fade
+            className="grid grid-cols-2 gap-x-6 gap-y-4 border-t border-border pt-6 sm:flex sm:flex-wrap sm:gap-x-10"
+          >
             {hero.meta.map((item) => (
               <div key={item.term} className="flex flex-col gap-1">
-                <dt className="text-xs uppercase tracking-[0.12em] text-muted-foreground">{item.term}</dt>
-                <dd className="text-sm font-medium text-foreground">{item.value}</dd>
+                <dt className="text-xs uppercase tracking-[0.12em] text-muted-foreground">
+                  {item.term}
+                </dt>
+                <dd className="whitespace-nowrap text-sm font-medium text-foreground">
+                  {item.value}
+                </dd>
               </div>
             ))}
           </dl>
