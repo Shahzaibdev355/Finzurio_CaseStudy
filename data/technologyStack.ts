@@ -8,14 +8,17 @@ export const techStackSection = {
 
 export const technologyStack: TechCategory[] = [
   { category: 'AI & Orchestration', items: [{ name: 'LangChain' }, { name: 'LangGraph' }] },
-  { category: 'LLM & Cloud AI', items: [{ name: 'AWS Bedrock' }, { name: 'Amazon Bedrock AgentCore' }] },
+  {
+    category: 'LLM & Cloud AI',
+    items: [{ name: 'Amazon Bedrock' }, { name: 'Bedrock AgentCore' }, { name: 'Amazon Nova Pro', note: 'judge model' }],
+  },
   { category: 'Agent Communication', items: [{ name: 'Model Context Protocol (MCP)' }] },
   { category: 'Backend', items: [{ name: 'Python' }, { name: 'FastAPI' }] },
   {
     category: 'Financial Data',
     items: [
       { name: 'Financial Modeling Prep (FMP)' },
-      { name: 'Alpha Vantage', note: 'Confirm it is still used' },
+      { name: 'Alpha Vantage' },
       { name: 'Frankfurter' },
     ],
   },
@@ -25,10 +28,10 @@ export const technologyStack: TechCategory[] = [
   },
   {
     category: 'Evaluation',
-    items: [
-      { name: 'Evaluation framework', placeholder: true },
-      { name: 'Judge model', placeholder: true },
-    ],
+    items: [{ name: 'DeepEval', note: 'LLM-as-a-judge' }, { name: 'Amazon Nova Pro', note: 'judge model' }],
   },
-  { category: 'Infrastructure', items: [{ name: 'AWS' }, { name: 'Amazon ECR' }, { name: 'AWS IAM' }] },
+  {
+    category: 'Infrastructure',
+    items: [{ name: 'AWS' }, { name: 'Amazon ECR' }, { name: 'AWS IAM' }, { name: 'AgentCore Memory' }],
+  },
 ]
