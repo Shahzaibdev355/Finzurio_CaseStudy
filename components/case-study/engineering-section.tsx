@@ -16,7 +16,7 @@ export function EngineeringSection() {
       gsap.from('[data-eng-card]', {
         autoAlpha: 0,
         y: 24,
-        stagger: { each: 0.06, grid: 'auto' },
+        stagger: 0.06,
         scrollTrigger: { trigger: '[data-eng-grid]', start: REVEAL_START, once: true },
       })
     })

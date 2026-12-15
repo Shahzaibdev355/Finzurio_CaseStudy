@@ -66,7 +66,7 @@ export function DashboardSection() {
   })
 
   return (
-    <section ref={ref} aria-labelledby="dashboard-title" className="overflow-hidden border-t border-border py-24 md:py-32">
+    <section style={{border: '' }}ref={ref} aria-labelledby="dashboard-title" className="overflow-hidden border-t border-border py-24 md:py-32">
       <Container className="flex flex-col gap-14">
         <SectionHeading id="dashboard-title" label={dashboardSection.label} title={dashboardSection.title} intro={dashboardSection.intro} />
         <div data-screens className="grid items-start gap-10 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] lg:gap-8">
