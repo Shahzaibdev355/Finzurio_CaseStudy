@@ -34,10 +34,7 @@ export function SiteHeader() {
       </a>
       <Container className="flex h-16 items-center justify-between gap-6">
         <a href="#top" className="flex items-center gap-2.5 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring">
-          <span aria-hidden className="flex size-6 items-center justify-center rounded-full border border-foreground">
-            <span className="size-1.5 rounded-full bg-ledger" />
-          </span>
-          <span className="font-serif text-xl leading-none">Finzurio</span>
+          <img src="/finzurio-logo.png" alt="Finzurio" className="h-12 w-auto" />
           <span className="hidden text-xs uppercase tracking-[0.14em] text-muted-foreground sm:inline">Case study</span>
         </a>
         <nav aria-label="Sections" className="hidden md:block">

@@ -12,15 +12,15 @@ const instrumentSerif = Instrument_Serif({
 })
 
 export const metadata: Metadata = {
-  title: 'Finzurio — AI Financial Intelligence, Powered by Multi-Agent Systems',
+  title: 'FinPilot — AI Financial Intelligence, Powered by Multi-Agent Systems',
   description:
-    'Engineering case study: Finzurio, an AI finance platform with five specialized agents coordinated by a supervisor, built with LangGraph, MCP and AWS Bedrock AgentCore.',
+    'Engineering case study: FinPilot, an AI finance platform with five specialized agents coordinated by a supervisor, built with LangGraph, MCP and AWS Bedrock AgentCore.',
   generator: 'v0.app',
   icons: {
     icon: [
       { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
       { url: '/icon-dark-32x32.png', media: '(prefers-color-scheme: dark)' },
-      { url: '/icon.svg', type: 'image/svg+xml' },
+      { url: '/icon.gif', type: 'image/svg+xml' },
     ],
     apple: '/apple-icon.png',
   },
