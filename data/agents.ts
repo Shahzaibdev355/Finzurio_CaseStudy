@@ -15,7 +15,7 @@ export const agents: Agent[] = [
     shortName: 'Market',
     code: 'MKT',
     responsibilities: [
-      'Market information and stock-related research.',
+      'Market information and stock related research.',
       'Retrieves relevant market data and interprets it.',
     ],
     exampleQuestion: 'How has Nvidia’s share price moved over the past month?',
@@ -37,8 +37,8 @@ export const agents: Agent[] = [
     shortName: 'Currency',
     code: 'FX',
     responsibilities: [
-      'Currency conversion and exchange-rate information.',
-      'Handles currency-related questions.',
+      'Currency conversion and exchange rate information.',
+      'Handles currency related questions.',
     ],
     exampleQuestion: 'What is 2,500 US dollars in euros at today’s rate?',
   },
@@ -47,11 +47,11 @@ export const agents: Agent[] = [
     name: 'Portfolio Agent',
     shortName: 'Portfolio',
     code: 'PRT',
-    responsibilities: ['Portfolio-related analysis and insights.'],
+    responsibilities: ['Portfolio related analysis and insights.'],
     exampleQuestion: 'How is my portfolio split across sectors?',
   },
   {
-    id: 'financial-analysis',
+    id: 'financial analysis',
     name: 'Financial Analysis Agent',
     shortName: 'Financial Analysis',
     code: 'FIN',

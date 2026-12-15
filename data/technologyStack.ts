@@ -28,7 +28,7 @@ export const technologyStack: TechCategory[] = [
   },
   {
     category: 'Evaluation',
-    items: [{ name: 'DeepEval', note: 'LLM-as-a-judge' }, { name: 'Amazon Nova Pro', note: 'judge model' }],
+    items: [{ name: 'DeepEval', note: 'LLM as a judge' }, { name: 'Amazon Nova Pro', note: 'judge model' }],
   },
   {
     category: 'Infrastructure',

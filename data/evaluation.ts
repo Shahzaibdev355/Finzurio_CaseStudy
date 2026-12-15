@@ -1,6 +1,6 @@
 /**
  * Evaluation report. Values are taken from the exported reports:
- * full run report-20261208-182641 (19 cases) and the portfolio re-run report-20261208-191944.
+ * full run report 20261208 182641 (19 cases) and the portfolio re run report 20261208 191944.
  */
 export const evaluationSection = {
   label: 'Evaluation',
@@ -12,7 +12,7 @@ export const evaluationSection = {
 export const evaluationWorkflow = [
   { title: 'Test dataset', body: 'Questions for each agent, with the expected behaviour.' },
   { title: 'Agent run', body: 'Each question runs through the full supervisor workflow.' },
-  { title: 'LLM-as-a-judge', body: 'A judge model scores each answer against the criteria.' },
+  { title: 'LLM as a judge', body: 'A judge model scores each answer against the criteria.' },
   { title: 'Pass / fail', body: 'Results, failures and latency are recorded per test case.' },
   { title: 'Improve', body: 'Failures drive changes, then the suite runs again.' },
 ]
@@ -62,8 +62,8 @@ export type Improvement = { change: string; effect: string }
 export const improvements: Improvement[] = [
   {
     change:
-      'Rewrote the two portfolio test cases to ask about the demo portfolio the tool actually returns, instead of user-supplied quantities.',
+      'Rewrote the two portfolio test cases to ask about the demo portfolio the tool actually returns, instead of user supplied quantities.',
     effect:
-      'Re-run on 8 Dec: 2 of 2 portfolio cases passed, with 100% on every metric. This fixed a mismatch between test and tool, not a fault in the agent.',
+      'Re run on 8 Dec: 2 of 2 portfolio cases passed, with 100% on every metric. This fixed a mismatch between test and tool, not a fault in the agent.',
   },
 ]

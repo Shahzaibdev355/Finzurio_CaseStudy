@@ -33,9 +33,9 @@ export const engineeringHighlights: EngineeringHighlight[] = [
     status: 'implemented',
   },
   {
-    title: 'Short-term conversational memory',
+    title: 'Short term conversational memory',
     area: 'Memory',
-    body: "Conversation state is checkpointed per thread with LangGraph's AgentCoreMemorySaver, so follow-up questions resolve against earlier answers.",
+    body: "Conversation state is checkpointed per thread with LangGraph's AgentCoreMemorySaver, so follow up questions resolve against earlier answers.",
     status: 'implemented',
   },
   {

@@ -20,21 +20,21 @@ export const challenges: Challenge[] = [
     approach:
       "Wrapped each provider as an MCP tool behind a single gateway, with typed inputs and a consistent error shape, so agents discover and call tools through one interface.",
     outcome:
-      "Every specialist uses the same tool-calling path. Adding or swapping a data provider no longer touches agent code.",
+      "Every specialist uses the same tool calling path. Adding or swapping a data provider no longer touches agent code.",
   },
   {
-    title: "Tool-calling reliability",
+    title: "Tool calling reliability",
     problem:
       "Models can pick the wrong tool or pass invalid arguments, and a wrong call produces a confident but wrong answer.",
     approach:
       "Kept each specialist to a small tool set with clear descriptions, and added tool selection as a pass/fail metric in the evaluation suite.",
     outcome:
-      "Tool selection scored 100% across all 19 evaluation cases, including the off-topic cases where no tool should be called.",
+      "Tool selection scored 100% across all 19 evaluation cases, including the off topic cases where no tool should be called.",
   },
   {
     title: "API subscription limits",
     problem:
-      "Free-tier data plans restrict endpoints and request volume. Company overviews came back without P/E, EPS or margins, and some news queries returned no articles.",
+      "Free tier data plans restrict endpoints and request volume. Company overviews came back without P/E, EPS or margins, and some news queries returned no articles.",
     approach:
       "Designed the agents to report missing data instead of filling the gap, and told them to say when a tool returns nothing.",
     outcome:
@@ -45,7 +45,7 @@ export const challenges: Challenge[] = [
     problem:
       "The supervisor must send each question to the right specialist, and specialist answers had to be clean enough to show a user.",
     approach:
-      "Wrote routing cases covering all five specialists plus an off-topic case, and reviewed the raw outputs from each evaluation run.",
+      "Wrote routing cases covering all five specialists plus an off topic case, and reviewed the raw outputs from each evaluation run.",
     outcome:
       "The supervisor routed all 6 routing cases correctly in about a second each. The review also showed that model reasoning text can leak into answers, which is still open.",
   },
@@ -56,7 +56,7 @@ export const challenges: Challenge[] = [
     approach:
       "Containerised the agent workflow for AgentCore Runtime, routed tools through AgentCore Gateway, and moved conversation state into AgentCore Memory with the LangGraph checkpointer.",
     outcome:
-      "The same workflow runs on AgentCore, and follow-up questions resolve against earlier answers.",
+      "The same workflow runs on AgentCore, and follow up questions resolve against earlier answers.",
   },
   {
     title: "IAM and infrastructure",
@@ -74,6 +74,6 @@ export const challenges: Challenge[] = [
     approach:
       "Traced each failure to its cause first. The portfolio tool returns a fixed demo portfolio, but the test questions supplied their own share counts, so the tests asked for something the tool cannot do. The test cases were rewritten rather than the prompts.",
     outcome:
-      "On re-run, both portfolio cases passed with 100% on every metric. The prompts were left unchanged, so the fix did not overfit them to the test set.",
+      "On re run, both portfolio cases passed with 100% on every metric. The prompts were left unchanged, so the fix did not overfit them to the test set.",
   },
 ];

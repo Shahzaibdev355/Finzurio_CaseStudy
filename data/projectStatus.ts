@@ -33,16 +33,16 @@ export const deployments: DeploymentEntry[] = [
 ]
 
 export const workingCapabilities: string[] = [
-  'Natural-language financial questions routed by the supervisor',
+  'Natural language financial questions routed by the supervisor',
   'Five specialized agents: Market, News, Currency, Portfolio, Financial Analysis',
   'Financial data retrieval through MCP tools',
   'Conversation memory across turns with AgentCore Memory',
-  'Automated evaluation: 17 of 19 cases passed in the full run, and the portfolio re-run passed 2 of 2',
+  'Automated evaluation: 17 of 19 cases passed in the full run, and the portfolio re run passed 2 of 2',
 ]
 
 export const knownLimitations: string[] = [
-  'The portfolio tool works on a fixed demo portfolio and does not accept user-supplied holdings',
-  'Free-tier data plans leave out some fundamentals (P/E, EPS, margins) and return no news for some tickers',
+  'The portfolio tool works on a fixed demo portfolio and does not accept user supplied holdings',
+  'Free tier data plans leave out some fundamentals (P/E, EPS, margins) and return no news for some tickers',
   'Model reasoning text can appear in answers',
   'Market data is delayed by one trading day',
 ]

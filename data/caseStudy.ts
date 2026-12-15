@@ -9,12 +9,12 @@ export const navigation = [
 export const hero = {
   eyebrow: 'Engineering case study',
   stack: 'LangGraph · MCP · Bedrock AgentCore',
-  titleLines: ['AI Financial Intelligence,', 'Powered by Multi-Agent Systems.'],
-  emphasis: 'Multi-Agent Systems.',
+  titleLines: ['AI Financial Intelligence,', 'Powered by Multi Agent Systems.'],
+  emphasis: 'Multi Agent Systems.',
   description:
-    'A production-oriented AI finance platform built with LangGraph, MCP, and AWS Bedrock AgentCore.',
+    'A production oriented AI finance platform built with LangGraph, MCP, and AWS Bedrock AgentCore.',
   detail:
-    'Five specialized agents handle market, news, currency, portfolio and financial-analysis questions. A supervisor decides which of them each request needs.',
+    'Five specialized agents handle market, news, currency, portfolio and financial analysis questions. A supervisor decides which of them each request needs.',
   meta: [
     { term: 'Agents', value: '5 specialists' },
     { term: 'Orchestration', value: 'Supervisor · LangGraph' },
@@ -43,9 +43,9 @@ export const overview = {
   ],
   highlights: [
     { term: 'Five specialized agents', body: 'One for each financial domain, each with its own tools.' },
-    { term: 'Supervisor-based orchestration', body: 'A supervisor routes every request to the right specialists.' },
+    { term: 'Supervisor based orchestration', body: 'A supervisor routes every request to the right specialists.' },
     { term: 'Financial data integrations', body: 'Market, company and currency data from external providers.' },
-    { term: 'MCP-based tool communication', body: 'Agents call tools through the Model Context Protocol.' },
+    { term: 'MCP based tool communication', body: 'Agents call tools through the Model Context Protocol.' },
   ],
 }
 

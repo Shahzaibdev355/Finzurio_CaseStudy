@@ -21,7 +21,7 @@ export const architectureSteps: ArchitectureStep[] = [
   {
     id: 'user',
     title: 'User',
-    subtitle: 'Natural-language question',
+    subtitle: 'Natural language question',
     body: 'A question arrives in plain language through the Finzurio interface.',
     status: 'implemented',
     at: 0,
@@ -70,10 +70,10 @@ export const architectureSteps: ArchitectureStep[] = [
 
 export const memoryNode = {
   title: 'Conversational memory',
-  subtitle: 'Short-term, per conversation',
-  body: 'Short-term memory keeps context across turns, so follow-up questions can refer to earlier answers. Where it runs (AgentCore Memory or in-process) is still to be confirmed.',
+  subtitle: 'Short term, per conversation',
+  body: 'Short term memory keeps context across turns, so follow up questions can refer to earlier answers. Where it runs (AgentCore Memory or in process) is still to be confirmed.',
   status: 'unconfirmed' as Status,
 }
 
 export const deploymentNote =
-  'Boundary between local and AWS-hosted components (AgentCore Runtime, AgentCore Gateway) is pending confirmation. See Project Status.'
+  'Boundary between local and AWS hosted components (AgentCore Runtime, AgentCore Gateway) is pending confirmation. See Project Status.'
