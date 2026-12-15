@@ -12,7 +12,7 @@ export type DashboardImage = {
 
 export const dashboardSection = {
   label: "Product",
-  title: "Inside FinPilot.",
+  title: "Inside Finzurio.",
   intro:
     "Three views of the product: the dashboard overview, the AI assistant, and market analysis.",
 };
@@ -24,7 +24,7 @@ export const dashboardImages: DashboardImage[] = [
     caption: "The overview a user lands on.",
     src: "/dashboard/main-dashboard.png",
     expectedPath: "/dashboard/main-dashboard.png",
-    alt: "FinPilot main dashboard",
+    alt: "Finzurio main dashboard",
     width: 1600,
     height: 1000,
   },
@@ -34,7 +34,7 @@ export const dashboardImages: DashboardImage[] = [
     caption: "The chat interface where questions reach the supervisor.",
     src: "/dashboard/ai-assistant.png",
     expectedPath: "/dashboard/ai-assistant.png",
-    alt: "FinPilot AI assistant chat interface",
+    alt: "Finzurio AI assistant chat interface",
     width: 1600,
     height: 1000,
   },
@@ -44,7 +44,7 @@ export const dashboardImages: DashboardImage[] = [
     caption: "Market insights and company analysis.",
     src: "/dashboard/market-insights.png",
     expectedPath: "/dashboard/market-insights.png",
-    alt: "FinPilot financial analysis and market insights view",
+    alt: "Finzurio financial analysis and market insights view",
     width: 1600, // replace with the file's real pixel size
     height: 1000, // replace with the file's real pixel size
     fit: "contain",

@@ -18,13 +18,14 @@ export default function Page() {
       <SiteHeader />
       <main id="main">
         <HeroSection />
+        <DashboardSection />
         <OverviewSection />
         <AgentsSection />
         <ArchitectureSection />
         <EngineeringSection />
         <EvaluationSection />
         <ChallengesSection />
-        <DashboardSection />
+        
         <TechStackSection />
         <ProjectStatusSection />
         <ClosingSection />

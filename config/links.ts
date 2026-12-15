@@ -9,7 +9,18 @@ export type ProjectLink = {
 }
 
 export const projectLinks = {
-  liveDemo: { label: 'Live Demo', href: null, placeholder: 'URL TBD' },
-  github: { label: 'GitHub Repository', href: null, placeholder: 'URL TBD' },
-  contact: { label: 'Contact', href: null, placeholder: 'Address TBD' },
+  liveDemo: {
+     label: 'Live Demo', 
+     href: 'https://finzurio-dashboard.vercel.app/', 
+     placeholder: 'URL TBD' },
+  github: {
+    label: 'GitHub Repository',
+    href: 'https://github.com/Shahzaibdev355/finzurio-dashboard',
+    placeholder: 'URL TBD',
+  },
+  contact: {
+    label: 'Contact',
+    href: 'mailto:contact@shahzaib.codes',
+    placeholder: 'Address TBD',
+  },
 } satisfies Record<string, ProjectLink>

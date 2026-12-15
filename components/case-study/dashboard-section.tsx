@@ -17,7 +17,7 @@ function ScreenFrame({ image, className }: { image: DashboardImage; className?: 
           <span aria-hidden className="size-2 rounded-full bg-border" />
           <span aria-hidden className="size-2 rounded-full bg-border" />
           <span aria-hidden className="size-2 rounded-full bg-border" />
-          <span className="ml-3 truncate text-xs text-muted-foreground">FinPilot · {image.title}</span>
+          <span className="ml-3 truncate text-xs text-muted-foreground">Finzurio · {image.title}</span>
         </div>
         <div className="relative" style={{ aspectRatio: `${image.width} / ${image.height}` }}>
           {image.src ? (

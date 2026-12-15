@@ -3,7 +3,7 @@ export type TechCategory = { category: string; items: TechItem[] }
 
 export const techStackSection = {
   label: 'Stack',
-  title: 'The Technology Behind FinPilot.',
+  title: 'The Technology Behind Finzurio.',
 }
 
 export const technologyStack: TechCategory[] = [

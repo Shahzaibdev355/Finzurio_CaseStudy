@@ -26,7 +26,7 @@ export const hero = {
 export const overview = {
   label: 'Overview',
   title: 'Financial Intelligence, Beyond the Dashboard.',
-  lead: 'FinPilot is an AI assistant for financial questions. Instead of reading charts and tables, you ask in plain language, and FinPilot gathers the data and explains it.',
+  lead: 'Finzurio is an AI assistant for financial questions. Instead of reading charts and tables, you ask in plain language, and Finzurio gathers the data and explains it.',
   paragraphs: [
     {
       heading: 'The problem',
@@ -34,7 +34,7 @@ export const overview = {
     },
     {
       heading: 'How it works',
-      body: 'You ask a question in natural language. FinPilot works out what kind of question it is, retrieves the relevant financial data through tools, and returns a written answer grounded in that data.',
+      body: 'You ask a question in natural language. Finzurio works out what kind of question it is, retrieves the relevant financial data through tools, and returns a written answer grounded in that data.',
     },
     {
       heading: 'Why multiple agents',
@@ -51,14 +51,14 @@ export const overview = {
 
 export const engineering = {
   label: 'Engineering',
-  title: 'Engineering the Intelligence Behind FinPilot.',
+  title: 'Engineering the Intelligence Behind Finzurio.',
   intro:
-    'The decisions that shape how FinPilot reasons, reaches data and runs. Each one is labelled by how far it has been verified.',
+    'The decisions that shape how Finzurio reasons, reaches data and runs. Each one is labelled by how far it has been verified.',
 }
 
 export const closing = {
   label: 'Closing',
   title: 'Exploring the Future of Financial Intelligence.',
   statement:
-    'FinPilot is an exercise in making AI agents dependable: specialized agents with scoped tools, a supervisor that coordinates them, a standard protocol for data access, and evaluation that tests the answers instead of trusting them.',
+    'Finzurio is an exercise in making AI agents dependable: specialized agents with scoped tools, a supervisor that coordinates them, a standard protocol for data access, and evaluation that tests the answers instead of trusting them.',
 }

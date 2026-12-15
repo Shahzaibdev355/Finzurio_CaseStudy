@@ -7,7 +7,7 @@ export type Agent = {
   exampleQuestion: string
 }
 
-/* Exact agent names from the FinPilot specification. Describe only supported functionality. */
+/* Exact agent names from the Finzurio specification. Describe only supported functionality. */
 export const agents: Agent[] = [
   {
     id: 'market',

@@ -37,7 +37,7 @@ export function SiteHeader() {
           <span aria-hidden className="flex size-6 items-center justify-center rounded-full border border-foreground">
             <span className="size-1.5 rounded-full bg-ledger" />
           </span>
-          <span className="font-serif text-xl leading-none">FinPilot</span>
+          <span className="font-serif text-xl leading-none">Finzurio</span>
           <span className="hidden text-xs uppercase tracking-[0.14em] text-muted-foreground sm:inline">Case study</span>
         </a>
         <nav aria-label="Sections" className="hidden md:block">

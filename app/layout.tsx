@@ -12,9 +12,9 @@ const instrumentSerif = Instrument_Serif({
 })
 
 export const metadata: Metadata = {
-  title: 'FinPilot — AI Financial Intelligence, Powered by Multi-Agent Systems',
+  title: 'Finzurio — AI Financial Intelligence, Powered by Multi-Agent Systems',
   description:
-    'Engineering case study: FinPilot, an AI finance platform with five specialized agents coordinated by a supervisor, built with LangGraph, MCP and AWS Bedrock AgentCore.',
+    'Engineering case study: Finzurio, an AI finance platform with five specialized agents coordinated by a supervisor, built with LangGraph, MCP and AWS Bedrock AgentCore.',
   generator: 'v0.app',
   icons: {
     icon: [

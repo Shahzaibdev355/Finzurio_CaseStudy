@@ -22,7 +22,7 @@ export const architectureSteps: ArchitectureStep[] = [
     id: 'user',
     title: 'User',
     subtitle: 'Natural-language question',
-    body: 'A question arrives in plain language through the FinPilot interface.',
+    body: 'A question arrives in plain language through the Finzurio interface.',
     status: 'implemented',
     at: 0,
   },
