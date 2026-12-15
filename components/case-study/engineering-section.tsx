@@ -3,7 +3,6 @@
 import { useRef } from 'react'
 import { engineering } from '@/data/caseStudy'
 import { engineeringHighlights } from '@/data/engineering'
-import { statusMeta, statusOrder } from '@/data/status'
 import { useGsap } from '@/hooks/use-gsap'
 import { gsap, MEDIA, REVEAL_START } from '@/lib/gsap'
 import { Container, StatusBadge } from './primitives'
@@ -24,20 +23,19 @@ export function EngineeringSection() {
   })
 
   return (
-    <section ref={ref} id="engineering" aria-labelledby="engineering-title" className="border-t border-border bg-card py-24 md:py-32">
+    <section
+      ref={ref}
+      id="engineering"
+      aria-labelledby="engineering-title"
+      className="border-t border-border bg-card py-24 md:py-32"
+    >
       <Container className="flex flex-col gap-14">
-        <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
-          <SectionHeading id="engineering-title" label={engineering.label} title={engineering.title} intro={engineering.intro} />
-          <dl className="flex shrink-0 flex-col gap-2 rounded-lg border border-border bg-background p-4">
-            <dt className="sr-only">Status legend</dt>
-            {statusOrder.map((s) => (
-              <dd key={s} className="flex items-center justify-between gap-6">
-                <StatusBadge status={s} />
-                <span className="text-xs text-muted-foreground">{statusMeta[s].description}</span>
-              </dd>
-            ))}
-          </dl>
-        </div>
+        <SectionHeading
+          id="engineering-title"
+          label={engineering.label}
+          title={engineering.title}
+          intro={engineering.intro}
+        />
 
         <ul data-eng-grid className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {engineeringHighlights.map((item) => (

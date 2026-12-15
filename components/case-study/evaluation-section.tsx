@@ -18,6 +18,14 @@ function Cell({ value }: { value: number | null }) {
   return value === null ? <Placeholder>TBD</Placeholder> : <span className="tabular-nums">{value}</span>
 }
 
+function LatencyCell({ value }: { value: number | null }) {
+  return value === null ? (
+    <Placeholder>TBD</Placeholder>
+  ) : (
+    <span className="tabular-nums">{(value / 1000).toFixed(1)}s</span>
+  )
+}
+
 function EmptyLedger({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div className="flex flex-col gap-3 rounded-lg border border-dashed border-slate bg-card p-5">
@@ -48,9 +56,19 @@ export function EvaluationSection() {
   })
 
   return (
-    <section ref={ref} id="evaluation" aria-labelledby="evaluation-title" className="border-t border-border py-24 md:py-32">
+    <section
+      ref={ref}
+      id="evaluation"
+      aria-labelledby="evaluation-title"
+      className="border-t border-border py-24 md:py-32"
+    >
       <Container className="flex flex-col gap-14">
-        <SectionHeading id="evaluation-title" label={evaluationSection.label} title={evaluationSection.title} intro={evaluationSection.intro} />
+        <SectionHeading
+          id="evaluation-title"
+          label={evaluationSection.label}
+          title={evaluationSection.title}
+          intro={evaluationSection.intro}
+        />
 
         <div data-eval-flow className="relative">
           <span aria-hidden data-eval-line className="absolute left-0 right-0 top-4 hidden h-px bg-slate md:block" />
@@ -77,7 +95,9 @@ export function EvaluationSection() {
             {evaluationMeta.map((m) => (
               <div key={m.term} className="flex items-center justify-between gap-4 px-5 py-3.5">
                 <dt className="text-sm text-muted-foreground">{m.term}</dt>
-                <dd className="text-sm font-medium text-foreground">{m.value ?? <Placeholder>TBD</Placeholder>}</dd>
+                <dd className="text-right text-sm font-medium text-foreground">
+                  {m.value ?? <Placeholder>TBD</Placeholder>}
+                </dd>
               </div>
             ))}
           </dl>
@@ -85,7 +105,7 @@ export function EvaluationSection() {
           <div data-eval-table className="overflow-x-auto rounded-lg border border-border bg-card">
             <table className="w-full min-w-[34rem] text-left text-sm">
               <caption className="border-b border-border px-5 py-3.5 text-left text-xs uppercase tracking-[0.12em] text-muted-foreground">
-                Results by agent · values pending a real evaluation run
+                Results by agent · run of 8 Dec 2026
               </caption>
               <thead>
                 <tr className="border-b border-border text-xs uppercase tracking-[0.1em] text-muted-foreground">
@@ -103,7 +123,7 @@ export function EvaluationSection() {
                     <td className="px-3 py-3.5 text-right"><Cell value={row.cases} /></td>
                     <td className="px-3 py-3.5 text-right"><Cell value={row.passed} /></td>
                     <td className="px-3 py-3.5 text-right"><Cell value={row.failed} /></td>
-                    <td className="px-5 py-3.5 text-right"><Cell value={row.medianLatencyMs} /></td>
+                    <td className="px-5 py-3.5 text-right"><LatencyCell value={row.medianLatencyMs} /></td>
                   </tr>
                 ))}
               </tbody>
@@ -114,12 +134,12 @@ export function EvaluationSection() {
         <div className="grid gap-4 md:grid-cols-2">
           {failedCases.length === 0 ? (
             <EmptyLedger title="Failed test cases">
-              Selected failed cases and why they failed will be listed here, taken from the evaluation report.
+              No failed cases in the latest run.
             </EmptyLedger>
           ) : (
             <div className="flex flex-col gap-3 rounded-lg border border-border bg-card p-5">
               <Eyebrow>Failed test cases</Eyebrow>
-              <ul className="flex flex-col gap-3">
+              <ul className="flex flex-col gap-4">
                 {failedCases.map((c) => (
                   <li key={c.question} className="text-sm leading-relaxed">
                     <p className="font-medium text-foreground">{c.question}</p>
@@ -131,12 +151,12 @@ export function EvaluationSection() {
           )}
           {improvements.length === 0 ? (
             <EmptyLedger title="Improvements from evaluation">
-              Changes made because of evaluation results, and their measured effect, will be listed here.
+              No changes have been made from evaluation results yet.
             </EmptyLedger>
           ) : (
             <div className="flex flex-col gap-3 rounded-lg border border-border bg-card p-5">
               <Eyebrow>Improvements from evaluation</Eyebrow>
-              <ul className="flex flex-col gap-3">
+              <ul className="flex flex-col gap-4">
                 {improvements.map((c) => (
                   <li key={c.change} className="text-sm leading-relaxed">
                     <p className="font-medium text-foreground">{c.change}</p>

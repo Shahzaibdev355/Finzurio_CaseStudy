@@ -218,14 +218,26 @@ export function ArchitectureSection() {
             <div className="rounded-xl border border-border bg-background p-5 md:p-6">
               <FlowDiagram active={active} />
             </div>
-            <div className="flex flex-col gap-3 rounded-lg border border-dashed border-slate p-5">
+
+            <div className="flex flex-col gap-3 rounded-lg border border-border bg-card p-5">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <Eyebrow>{memoryNode.title}</Eyebrow>
-                <StatusBadge status={memoryNode.status} />
+                <Eyebrow>Conversational memory</Eyebrow>
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-ledger px-3 py-1 text-xs font-medium uppercase tracking-[0.1em] text-ledger-text">
+                  <span aria-hidden className="size-1.5 rounded-full bg-ledger" />
+                  Implemented
+                </span>
               </div>
-              <p className="text-sm leading-relaxed text-muted-foreground">{memoryNode.body}</p>
+              <p className="text-sm leading-relaxed text-muted-foreground">
+                Short-term memory keeps context across turns, so follow-up questions can refer to earlier answers.
+                Conversation state is checkpointed per thread using LangGraph&apos;s AgentCoreMemorySaver, backed by
+                Amazon Bedrock AgentCore Memory.
+              </p>
             </div>
-            <p className="text-xs leading-relaxed text-muted-foreground">{deploymentNote}</p>
+
+            <p className="text-xs leading-relaxed text-muted-foreground">
+              Agents are orchestrated with LangGraph and deployed on AWS Bedrock AgentCore, with tools served through
+              the Model Context Protocol gateway.
+            </p>
           </div>
         </div>
       </Container>

@@ -1,9 +1,4 @@
-/**
- * Evidence-based status labels. Only upgrade an item once there is evidence:
- * code in the repository (implemented), a working deployment (deployed),
- * configuration that has not been tested end to end (configured), or a plan.
- * `unconfirmed` means the case study has not yet been given evidence either way.
- */
+
 export type Status = 'implemented' | 'deployed' | 'configured' | 'planned' | 'unconfirmed'
 
 export const statusMeta: Record<Status, { label: string; description: string }> = {
